@@ -1,4 +1,4 @@
-Developed a full-stack online learning platform using React.js, Node.js, Express.js, and MongoDB, enabling users to browse, purchase, and stream video courses.
+Developed a full-stack online learning platform using React.js, Node.js, Express.js, and Mysql, enabling users to browse, purchase, and stream video courses.
 
 Implemented secure user authentication and authorization with JWT & cookies, ensuring data privacy and controlled access to premium content.
 
